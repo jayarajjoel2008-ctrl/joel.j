@@ -7,6 +7,14 @@
   --gray-800: #1f2937;
 }
 
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;800&display=swap');
+
+/* stylelint-disable at-rule-no-unknown */
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+/* stylelint-enable at-rule-no-unknown */
+
 body {
   margin: 0;
   min-height: 100vh;
@@ -22,6 +30,8 @@ body {
   border: none;
   cursor: pointer;
   transition: background-color 0.2s ease;
+  display: inline-block;
+  text-decoration: none;
 }
 
 .btn-primary:hover {
@@ -36,6 +46,8 @@ body {
   border: none;
   cursor: pointer;
   transition: background-color 0.2s ease;
+  display: inline-block;
+  text-decoration: none;
 }
 
 .btn-secondary:hover {
@@ -47,6 +59,9 @@ body {
   border-radius: 1rem;
   box-shadow: 0 10px 15px rgba(0, 0, 0, 0.08);
   padding: 1.5rem;
+  display: block;
+  text-decoration: none;
+  color: inherit;
 }
 
 .input {
