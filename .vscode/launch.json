@@ -10,7 +10,7 @@
             "name": "Run nodemon",
             "runtimeExecutable": "nodemon",
             "cwd": "${workspaceFolder}",
-            "args": []
+            "args": ["backend/server.js"]
         },
         {
             "type": "node",
